@@ -197,3 +197,4 @@ photos/pragmata_03.jpg
 photos/horizon_zero_dawn_05.jpg
 photos/horizon_zero_dawn_06.jpg
 photos/blazblue_centralfiction_02.jpg
+photos/little_misfortune_01.jpg
