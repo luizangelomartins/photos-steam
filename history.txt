@@ -200,3 +200,4 @@ photos/blazblue_centralfiction_02.jpg
 photos/little_misfortune_01.jpg
 photos/mio_memories_in_orbit_03.jpg
 photos/horizon_zero_dawn_03.jpg
+photos/yunyun_syndrome_rhythm_psychosis2.jpg
