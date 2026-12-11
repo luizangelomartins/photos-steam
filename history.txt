@@ -206,3 +206,4 @@ photos/pragmata_02.jpg
 photos/final_fantasy_07_remake_intergrade_06.jpg
 photos/blazblue_centralfiction_02.jpg
 photos/horizon_zero_dawn_01.jpg
+photos/far_lone_sails.jpg
