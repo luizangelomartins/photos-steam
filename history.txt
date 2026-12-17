@@ -212,3 +212,4 @@ photos/hollow_knight_silksong_02.jpg
 photos/little_misfortune_01.jpg
 photos/final_fantasy_07_remake_intergrade_01.jpg
 photos/ai_limit_01.jpg
+photos/hollow_knight_silksong_01.jpg
