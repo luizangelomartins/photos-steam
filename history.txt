@@ -215,3 +215,4 @@ photos/ai_limit_01.jpg
 photos/hollow_knight_silksong_01.jpg
 photos/stellar_blade_01.jpg
 photos/yunyun_syndrome_rhythm_psychosis4.jpg
+photos/final_fantasy_07_remake_intergrade_02.jpg
