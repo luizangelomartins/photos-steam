@@ -220,3 +220,4 @@ photos/yunyun_syndrome_rhythm_psychosis1.jpg
 photos/ascend_to_zero_01.jpg
 photos/pragmata_01.jpg
 photos/blazblue_centralfiction_01.jpg
+photos/horizon_zero_dawn_02.jpg
