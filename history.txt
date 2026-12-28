@@ -223,3 +223,4 @@ photos/blazblue_centralfiction_01.jpg
 photos/horizon_zero_dawn_02.jpg
 photos/cyberpunk_2077_03.jpg
 photos/doki_doki_literature_club_02.jpg
+photos/hollow_knight_silksong.jpg
