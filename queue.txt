@@ -1,4 +1,3 @@
-photos/clair_obscur_expedition_33.jpg
 photos/horizon_zero_dawn_05.jpg
 photos/cyberpunk_2077_02.jpg
 photos/stellar_blade_02.jpg
